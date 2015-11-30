@@ -104,62 +104,70 @@ To contact E. Lynn Usery, call 1-573-308-3837 or send a message to this address:
 BTW Tweet: \#geovocampdc15
 
 See last year's schedule for an idea of the general schedule, access and briefings on topics.
-Organizers and Participants[edit]
 
-Gary Berg-Cross (SOCoP) (general & local coordinator)
-Krzysztof Janowicz (UCSB)
-Gaurav Sinha (Ohio University)
-Charles F. Vardeman (University of Notre Dame)
-Lynn Usery (USGS)
-Kerstin Lehnert (Columbia University)
-Torsten Hahmann (University of Maine)
+##Organizers and Participants
+
+1. Gary Berg-Cross (SOCoP) (general & local coordinator)
+1. Krzysztof Janowicz (UCSB)
+1. Gaurav Sinha (Ohio University)
+1. Charles F. Vardeman (University of Notre Dame)
+1. Lynn Usery (USGS)
+1. Kerstin Lehnert (Columbia University)
+1. Torsten Hahmann (University of Maine)
 Feel free to contact our overall coordinator - Gary Berg-Cross (SOCoP Secretary) gbergcross@gmail.com.
-Participants[edit]
+
+### Participants
 
 (add your name)
-Gary Berg-Cross (SOCoP)
-Lynn Usery (USGS)
-Samantha Arundel (USGS CEGIS)
-Gaurav Sinha (Ohio University)
-Charles F. Vardeman (University of Notre Dame)
-Kerstin Lehnert (Columbia) first day only
-Steve Richard (University of Arizona)
-Rick Hooper (CUAHSI)
-Joshua Lieberman (Harvard)
-Boleslo E. Romero (UCSB)
-David Mark (University of Buffalo)
-John Deck (Berkeley Natural History Museums, University of California at Berkeley)
-Kathleen E Stewart (University of Maryland) first 2 days only
-Briana Sullivan ( University of New Hampshire)
-Chen-Chieh from NUS (Singapore) & UIUC
-Richard Markeloff (Raytheon BBN Technologies)
-Tim Zimmerlin (Automation Technologies)
-Kelly Hatfield (Software Engineer, Tactical Edge)
-Marco Neumann (Lotico Washington Semantic Web) may not be all days
-Lamar Henderson (ChairBuilding Life-Cycle/Information Modeling Ontology Project (BLIMOP) buildingSMARTalliance (bSa) National Institute of Building Sciences (NIBS))
+
+1. Gary Berg-Cross (SOCoP)
+1. Lynn Usery (USGS)
+1. Samantha Arundel (USGS CEGIS)
+1. Gaurav Sinha (Ohio University)
+1. Charles F. Vardeman (University of Notre Dame)
+1. Kerstin Lehnert (Columbia) first day only
+1. Steve Richard (University of Arizona)
+1. Rick Hooper (CUAHSI)
+1. Joshua Lieberman (Harvard)
+1. Boleslo E. Romero (UCSB)
+1. David Mark (University of Buffalo)
+1. John Deck (Berkeley Natural History Museums, University of California at Berkeley)
+1. Kathleen E Stewart (University of Maryland) first 2 days only
+1. Briana Sullivan ( University of New Hampshire)
+1. Chen-Chieh from NUS (Singapore) & UIUC
+1. Richard Markeloff (Raytheon BBN Technologies)
+1. Tim Zimmerlin (Automation Technologies)
+1. Kelly Hatfield (Software Engineer, Tactical Edge)
+1. Marco Neumann (Lotico Washington Semantic Web) may not be all days
+1. Lamar Henderson (ChairBuilding Life-Cycle/Information Modeling Ontology Project (BLIMOP) buildingSMARTalliance (bSa) National Institute of Building Sciences (NIBS))
+
 Feel free to contact our overall coordinator - Gary Berg-Cross (SOCoP Secretary) gbergcross@gmail.com. If you have trouble editing participants I can help.
-Not sure if I can attend, but interested[edit]
 
-Krzysztof Janowicz (UCSB)
-Torsten Hahmann (University of Maine)
-Todd Pehle
-Boyan Brodaric (NRCan/RNCan)
-Terry Longstreth
+### Not sure if I can attend, but interested
+
+1. Krzysztof Janowicz (UCSB)
+1. Torsten Hahmann (University of Maine)
+1. Todd Pehle
+1. Boyan Brodaric (NRCan/RNCan)
+1. Terry Longstreth
 ....
-Would like to participate remotely[edit]
 
-Marshall Ma (rpi)
-Alex Sorokine (Oak Ridge)
-WenWen Li (Arizona State)
-Robert Rovetto (Buffalo)
-Ouida Meier (University of Hawaii)
-Would like to, but can't[edit]
+### Would like to participate remotely
 
-Bob Arko (Columbia)
-Pascal Hitzler (Wright State)
-Scott Peckham (U of Colorado)
+1. Marshall Ma (rpi)
+1. Alex Sorokine (Oak Ridge)
+1. WenWen Li (Arizona State)
+1. Robert Rovetto (Buffalo)
+1. Ouida Meier (University of Hawaii)
+
+### Would like to, but can't
+
+1. Bob Arko (Columbia)
+1. Pascal Hitzler (Wright State)
+1. Scott Peckham (U of Colorado)
 (add your name)
-Directions to USGS[edit]
+
+##Directions to USGS
 
 U.S. Geological Survey (USGS) National Center 12201 Sunrise Valley Drive, Reston, VA 20192 Directions to the USGS from the Beltway (I-495): Take the Dulles Toll Road west to exit 12, Reston Parkway. Turn left (south) onto Reston Parkway. At second light, turn right onto Sunrise Valley Drive and at second light, turn left at USGS Drive. A sign will indicate visitors parking. To get to the USGS by Metrobus and Metrorail: A bus comes to the USGS from the West Falls Church Metro Station (Orange Line). For exact information regarding bus number, fares, and times of departure, call 202-637-7000 . Admission to the USGS building: Follow signs from the Visitors Parking. You show an ID there to park. It is a simple walk to the visitor's entrance which is marked on the building. All visitors must enter at the Visitors Entrance and pass through a security screening process.
 All packages, briefcases, handbags, etc. will be scanned. Visitors must sign in and present a picture identification, such as a State driver’s license here as you did for parking. The guard will then issue a visitor’s badge/tag that must be worn at all times.
